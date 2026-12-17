@@ -25,12 +25,12 @@
 (function(){
   // Ganti dengan nomor WA usaha. Contoh: 6281234567890
   const NOMOR_WA = '6285697014554';
-  document.getElementById('6285697014554').addEventListener('click', function(){
+  document.getElementById('wa-link').addEventListener('click', function(){
     if(!/^62\d{8,13}$/.test(NOMOR_WA)){
       alert('Silakan ganti NOMOR_WA di file kontak.html dengan nomor WhatsApp usaha, diawali 62.');return;
     }
     const pesan = 'Halo SIAP BANTU, saya ingin memesan layanan SIAP BANTU. Mohon informasinya.';
-    window.open('https://wa.me/'6285697014554'?text='+encodeURIComponent(pesan),'_blank','noopener,noreferrer');
+    window.open('https://wa.me/'+NOMOR_WA+'?text='+encodeURIComponent(pesan),'_blank','noopener,noreferrer');
   });
   document.querySelectorAll('.social').forEach(function(link){
     const href = link.getAttribute('href');
